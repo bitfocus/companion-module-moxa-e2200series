@@ -28,7 +28,7 @@
 	},
 	"dependencies": {
 		"@companion-module/base": "~2.2.2",
-		"axios": "^1.21.0",
+		"axios": "^1.22.0",
 		"p-queue": "^10.0.0"
 	},
 	"devDependencies": {
